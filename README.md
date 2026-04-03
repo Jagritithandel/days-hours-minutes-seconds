@@ -14,7 +14,7 @@ This is a simple Python CLI program that converts a given number of seconds into
 
 ## 🧠 How It Works
 The program divides total seconds step by step:
-- 1 day = 24*60*60 seconds
+- 1 day = 24(60*60) seconds
 - 1 hour = 60*60 seconds
 - 1 minute = 60 seconds
 
